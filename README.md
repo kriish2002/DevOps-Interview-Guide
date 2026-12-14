@@ -35,3 +35,7 @@ Have an interview experience worth sharing? Add it as a new file under the match
 ## Support this
 
 This is maintained on personal time, and it only stays useful because people keep contributing their interview experiences. If it helped your prep, starring the repo is the simplest way to say thanks — it also makes the repo easier for the next person to find.
+
+## Practice method
+
+Select a role, answer questions aloud without notes, and reproduce technical scenarios in a disposable lab. Explain symptoms, diagnostic commands, likely causes, verification and rollback. Keep practice notes separate from original interview write-ups.
